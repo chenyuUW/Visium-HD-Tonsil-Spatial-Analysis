@@ -1,0 +1,18 @@
+# Local input data and generated outputs
+/data/raw/
+/GC_ROI_Results_v6/
+*.rds
+*.RDS
+*.h5
+*.h5ad
+*.parquet
+*.cloupe
+*.zip
+*.tar.gz
+*.qpdata
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.DS_Store
+Thumbs.db
